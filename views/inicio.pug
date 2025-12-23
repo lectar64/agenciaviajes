@@ -1,0 +1,36 @@
+extends ./layout/index
+
+block slider
+    .slider
+        h1 Rio de Janeiro
+        em aventura
+block contenido
+    main.container.mt-5
+        h2.text-center.mb-5 Sobre Nosotros
+        .row.mb-5
+            //- Columna para el texto a la izquierda
+            .col-md-6
+                p
+                    | Lorem ipsum dolor sit amet consectetur adipisicing elit fermentum, impedit parturient
+                p
+                    | Tortor lectus habitant etiam integer potenti molestie nulla habitasse, risus a semper m
+
+            //- Columna para la imagen a la derecha
+            .col-md-6
+                img(src="/img/inicio_nosotros.jpg", alt="Imagen de Nosotros", class="img-fluid rounded")
+
+        include ./layout/layout_viajes
+
+    .descuento
+        .container
+            .row
+                .col-md-6
+                    .contenido
+                        h3 5% de Descuento
+                        p.titulo Viaje a Canada
+                        p.fecha 20 de marzo de 2025 - 29 de marzo dee 2025
+                        p.precio 2.500
+
+    .container
+        h2.mt-5.text-center TESTIMONIOS
+            include ./layout/layout_testimonio
